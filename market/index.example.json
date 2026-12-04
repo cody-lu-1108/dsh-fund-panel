@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "title": "dsh-fund-panel",
+  "description": "开放式基金看板：净值、持仓、当日盈亏、定投记账与问答。",
+  "generatedAt": "2026-12-05T00:00:00.000Z",
+  "plugins": [
+    {
+      "name": "dsh-fund-panel",
+      "description": "在会话里加一个「基金看板」标签页：净值走势、持仓市值与当日盈亏、定投记账、警告条和问答窗。",
+      "category": "finance",
+      "keywords": ["fund", "nav", "portfolio", "dashboard", "基金"],
+      "homepage": "https://github.com/<your-name>/dsh-fund-panel",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "source": { "kind": "npm", "registry": "npm" },
+          "engines": { "dsh": ">=0.2.2-0" },
+          "publishTimestamp": "2026-12-05T00:00:00.000Z"
+        }
+      ],
+      "defaultVersion": "0.1.0"
+    }
+  ]
+}

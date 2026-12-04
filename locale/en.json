@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Fund dashboard",
+    "description": "Adds a Fund dashboard tab: NAV history with an average-cost line, position value and day P&L, manual-buy ledger commands, warnings, and an in-panel assistant. Your ledger lives in your own data directory, never in the package.",
+    "detail": "docs/DETAIL.md"
+  }
+}

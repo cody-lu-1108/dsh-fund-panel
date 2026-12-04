@@ -1,0 +1,44 @@
+{
+  "_comment": "示例账本。把它复制到 ~/.dsh-fund-panel/holdings.json（或 DSH_FUND_PANEL_DIR 指向的目录），按自己的情况改。字段含义见 README。",
+  "version": 1,
+  "baseDate": "2026-12-04",
+  "purchases": [],
+  "funds": [
+    {
+      "code": "000307",
+      "name": "易方达黄金ETF联接A",
+      "short": "黄金",
+      "baseShares": 78.4401,
+      "baseCost": 200,
+      "dailyBuy": 0,
+      "feeRate": 0.0015,
+      "confirmDays": 1,
+      "startDate": null,
+      "role": "持有·不加仓"
+    },
+    {
+      "code": "019172",
+      "name": "摩根纳斯达克100指数(QDII)人民币A",
+      "short": "纳指100",
+      "baseShares": 18.8786,
+      "baseCost": 30,
+      "dailyBuy": 10,
+      "feeRate": 0.0015,
+      "confirmDays": 2,
+      "startDate": "2026-12-07",
+      "role": "定投"
+    },
+    {
+      "code": "007339",
+      "name": "易方达沪深300ETF联接C",
+      "short": "沪深300",
+      "baseShares": 0,
+      "baseCost": 0,
+      "dailyBuy": 15,
+      "feeRate": 0,
+      "confirmDays": 1,
+      "startDate": "2026-12-07",
+      "role": "定投"
+    }
+  ]
+}
