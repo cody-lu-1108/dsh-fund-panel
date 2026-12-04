@@ -1,11 +1,13 @@
-{
+﻿{
   "name": "dsh-fund-panel",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Open-end fund dashboard inside DeepSeek Harness: live NAV, positions and daily P&L, weekly review, warnings and an in-panel assistant.",
   "type": "module",
   "license": "MIT",
   "author": "cody_lu",
-  "homepage": "https://www.npmjs.com/package/dsh-fund-panel",
+  "homepage": "https://github.com/cody-lu-1108/dsh-fund-panel#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/cody-lu-1108/dsh-fund-panel.git" },
+  "bugs": { "url": "https://github.com/cody-lu-1108/dsh-fund-panel/issues" },
   "keywords": [
     "dsh",
     "dsh-plugin",

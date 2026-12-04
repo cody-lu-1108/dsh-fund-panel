@@ -1,6 +1,8 @@
-﻿# 基金看板（dsh-fund-panel）
+# 基金看板（dsh-fund-panel）
 
 在 DeepSeek Harness（DSH）的会话里加一个「基金看板」标签页：看净值、看持仓市值和当天盈亏、记录手动买入、每天扫一眼就够。
+
+源码与问题反馈：https://github.com/cody-lu-1108/dsh-fund-panel
 
 ## 它解决什么问题
 
